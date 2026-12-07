@@ -12,7 +12,7 @@
 
 <!--https://github.com/anuraghazra/github-readme-stats-->
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=jskyzero&layout=compact&langs_count=10&theme=dracula">
+<!-- <img src="https://github-stats-extended.vercel.app/api/top-langs?username=jskyzero&layout=compact&langs_count=10&theme=dracula&role=OWNER,ORGANIZATION_MEMBER&size_weight=0.5&count_weight=0.5" /> -->
 
 
 
