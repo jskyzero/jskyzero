@@ -6,7 +6,7 @@
 + 🌆 jskyzero, call me `sky` or `jsky` 
 + 🎮 action game designer in [Tencent](https://github.com/Tencent)
 + 🖥 program for `fun` and `efficiency`
-+ 🛠 learn for Game Develop & [Computer Science](https://oyovoyo.github.io/)
++ 🛠 learn for game develop & [Computer Science](https://oyovoyo.github.io/)
 + 👻 visit my blog [「設計者筆記」](https://design.jskyzero.com/) about game design
 
 
